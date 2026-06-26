@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dretakis Villas — Παραδοσιακές κρητικές βίλες πάνω από την παραλία Κουρεμένου</title>
+<meta name="description" content="Τρεις παραδοσιακές πέτρινες βίλες σε ήσυχο λόφο πάνω από την παραλία Κουρεμένου, κοντά στο Παλαίκαστρο στην Ανατολική Κρήτη. Θέα θάλασσα, κήπος με ελιές, ξυλόφουρνος, A/C και WiFi.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#2b2722;
+    --stone:#6b6358;
+    --sand:#f3ece1;
+    --paper:#fbf7f0;
+    --olive:#5b6b4f;
+    --olive-deep:#3f4c37;
+    --sea:#3f7a82;
+    --terracotta:#bf6b46;
+    --terracotta-deep:#a3552f;
+    --line:#e2d6c4;
+    --shadow:rgba(63,55,40,.14);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:'Inter',system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
+    color:var(--ink);background:var(--sand);line-height:1.6;-webkit-font-smoothing:antialiased;
+  }
+  h1,h2,h3{font-family:'Fraunces',Georgia,serif;font-weight:500;line-height:1.08;letter-spacing:-.01em}
+  a{color:inherit}
+  img{display:block;max-width:100%}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+  .eyebrow{font-size:.72rem;letter-spacing:.22em;text-transform:uppercase;font-weight:700;color:var(--terracotta-deep)}
+
+  .topbar{background:var(--olive-deep);color:#eee6d8;font-size:.82rem;letter-spacing:.02em}
+  .topbar .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-top:9px;padding-bottom:9px;flex-wrap:wrap}
+  .topbar a{text-decoration:none;opacity:.92}.topbar a:hover{opacity:1;text-decoration:underline}.topbar .where{opacity:.78}
+
+  nav{position:sticky;top:0;z-index:50;background:rgba(251,247,240,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+  nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:18px;padding-top:16px;padding-bottom:16px}
+  .brand{font-family:'Fraunces',serif;font-size:1.28rem;font-weight:600;letter-spacing:-.01em;text-decoration:none;display:flex;align-items:baseline;gap:9px;white-space:nowrap}
+  .brand small{font-family:'Inter';font-size:.62rem;letter-spacing:.2em;text-transform:uppercase;color:var(--stone);font-weight:700}
+  .navlinks{display:flex;gap:26px;align-items:center}
+  .navlinks a{text-decoration:none;font-size:.92rem;color:var(--stone);font-weight:600}.navlinks a:hover{color:var(--ink)}
+  .nav-actions{display:flex;align-items:center;gap:10px;flex-shrink:0}
+  .btn{display:inline-block;background:var(--terracotta);color:#fff;text-decoration:none;font-weight:700;font-size:.92rem;padding:11px 20px;border-radius:999px;border:none;cursor:pointer;transition:background .18s ease,transform .18s ease;box-shadow:0 6px 18px -8px var(--terracotta-deep)}
+  .btn:hover{background:var(--terracotta-deep);transform:translateY(-1px)}
+  .btn-ghost{background:transparent;color:var(--ink);border:1px solid var(--ink);box-shadow:none}.btn-ghost:hover{background:var(--ink);color:var(--sand)}
+  .lang-switch{display:inline-flex;background:#eee4d6;border:1px solid var(--line);padding:4px;border-radius:999px;gap:3px}
+  .lang-switch button{border:0;background:transparent;color:var(--stone);font:inherit;font-size:.78rem;font-weight:800;padding:7px 10px;border-radius:999px;cursor:pointer;letter-spacing:.04em}
+  .lang-switch button.active{background:var(--ink);color:var(--sand)}
+  @media(max-width:860px){.navlinks{display:none}.brand small{display:none}.nav-cta{display:none}}
+
+  .hero{position:relative;overflow:hidden;background:var(--olive-deep)}
+  .hero-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.62}
+  .hero-grad{position:absolute;inset:0;background:linear-gradient(180deg,rgba(40,47,33,.58) 0%,rgba(40,47,33,.24) 35%,rgba(43,39,34,.82) 100%)}
+  .hero .wrap{position:relative;z-index:2;padding-top:108px;padding-bottom:108px;color:#fdf8ef}
+  .hero .eyebrow{color:#f0c9ac}.hero h1{font-size:clamp(2.4rem,6vw,4.35rem);max-width:15ch;margin:.5em 0 .35em;font-weight:500;text-shadow:0 2px 30px rgba(0,0,0,.25)}
+  .hero p.lead{font-size:1.18rem;max-width:52ch;color:#f3ebdd;font-weight:400}.hero-cta{display:flex;gap:14px;margin-top:34px;flex-wrap:wrap}.hero .btn-ghost{color:#fdf8ef;border-color:rgba(253,248,239,.62)}.hero .btn-ghost:hover{background:#fdf8ef;color:var(--olive-deep)}
+  .hero-facts{display:flex;gap:34px;margin-top:48px;flex-wrap:wrap}.hero-facts div{font-size:.9rem;color:#ece2d2}.hero-facts strong{display:block;font-family:'Fraunces',serif;font-size:1.5rem;color:#fff;font-weight:500}
+
+  .strip{background:var(--paper);border-bottom:1px solid var(--line)}
+  .strip .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;padding-top:20px;padding-bottom:20px}.strip span{font-size:.86rem;color:var(--stone);display:flex;align-items:center;gap:9px}.strip svg{width:18px;height:18px;stroke:var(--sea);fill:none;stroke-width:1.7}
+
+  section{padding:84px 0}.sec-head{max-width:60ch;margin-bottom:48px}.sec-head h2{font-size:clamp(1.9rem,4vw,2.8rem);margin:.35em 0 .4em}.sec-head p{color:var(--stone);font-size:1.08rem}
+  .welcome{background:var(--sand)}.welcome .grid{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center}.welcome img{border-radius:16px;height:100%;min-height:340px;object-fit:cover;box-shadow:0 24px 50px -24px var(--shadow)}.welcome blockquote{font-family:'Fraunces',serif;font-size:1.45rem;line-height:1.4;color:var(--olive-deep);margin:0 0 22px;font-weight:400}.welcome .sig{font-size:.92rem;color:var(--stone)}.welcome .sig strong{color:var(--ink);font-weight:700}
+  @media(max-width:780px){.welcome .grid{grid-template-columns:1fr;gap:30px}.welcome img{min-height:240px}}
+
+  .villas{background:var(--paper)}.villa-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}.villa{background:var(--sand);border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column;transition:transform .2s ease,box-shadow .2s ease}.villa:hover{transform:translateY(-4px);box-shadow:0 22px 44px -26px var(--shadow)}.villa .ph{height:188px;object-fit:cover;width:100%}.villa .body{padding:24px;display:flex;flex-direction:column;flex:1}.villa .tag{font-size:.7rem;letter-spacing:.16em;text-transform:uppercase;color:var(--sea);font-weight:800}.villa h3{font-size:1.4rem;margin:6px 0 4px}.villa .cap{color:var(--stone);font-size:.9rem;margin-bottom:14px}.villa ul{list-style:none;font-size:.9rem;color:var(--ink);margin-bottom:18px}.villa li{padding:5px 0;border-bottom:1px dotted var(--line);display:flex;justify-content:space-between;gap:10px}.villa li:last-child{border-bottom:none}.villa li span{color:var(--stone);text-align:right}.villa .villa-cta{margin-top:auto}.villa .villa-cta a{display:block;text-align:center;text-decoration:none;font-weight:800;font-size:.9rem;padding:11px;border-radius:10px;background:var(--olive);color:#fff;transition:background .18s}.villa .villa-cta a:hover{background:var(--olive-deep)}
+  @media(max-width:780px){.villa-grid{grid-template-columns:1fr}}
+
+  .amen{background:var(--olive-deep);color:#f1e9da}.amen .eyebrow{color:#f0c9ac}.amen .sec-head h2{color:#fff}.amen .sec-head p{color:#d8cdb9}.amen-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}.amen-card{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);border-radius:14px;padding:24px}.amen-card svg{width:26px;height:26px;stroke:#e9b48f;fill:none;stroke-width:1.6;margin-bottom:12px}.amen-card h3{font-size:1.08rem;color:#fff;margin-bottom:6px;font-family:'Inter';font-weight:800}.amen-card p{font-size:.86rem;color:#cfc4b0}
+  @media(max-width:900px){.amen-grid{grid-template-columns:repeat(2,1fr)}}@media(max-width:480px){.amen-grid{grid-template-columns:1fr}}
+
+  .explore .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}.place{border-radius:14px;overflow:hidden;position:relative;min-height:270px;display:flex;align-items:flex-end;color:#fff;text-decoration:none}.place img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .4s ease}.place:hover img{transform:scale(1.05)}.place .ov{position:absolute;inset:0;background:linear-gradient(180deg,transparent 30%,rgba(40,40,30,.78) 100%)}.place .txt{position:relative;z-index:2;padding:22px}.place .dist{font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:#f0c9ac;font-weight:800}.place h3{font-size:1.3rem;margin-top:4px}@media(max-width:780px){.explore .grid{grid-template-columns:1fr}}
+
+  .enquire{background:var(--paper);border-top:1px solid var(--line)}.enquire .grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:start}.enquire h2{font-size:clamp(1.9rem,4vw,2.6rem);margin-bottom:16px}.enquire .lead{color:var(--stone);font-size:1.06rem;margin-bottom:26px}.contact-line{display:flex;align-items:center;gap:13px;padding:14px 0;border-bottom:1px solid var(--line);font-size:.96rem}.contact-line svg{width:20px;height:20px;stroke:var(--sea);fill:none;stroke-width:1.7;flex-shrink:0}.contact-line a{text-decoration:none;font-weight:700}.contact-line a:hover{color:var(--terracotta-deep)}.contact-line small{display:block;color:var(--stone);font-size:.76rem;letter-spacing:.05em;text-transform:uppercase;font-weight:800}
+  form{background:var(--sand);border:1px solid var(--line);border-radius:18px;padding:30px;box-shadow:0 24px 50px -30px var(--shadow)}form h3{font-size:1.3rem;margin-bottom:4px}form .formsub{color:var(--stone);font-size:.9rem;margin-bottom:22px}.field{margin-bottom:16px}.field label{display:block;font-size:.78rem;letter-spacing:.06em;text-transform:uppercase;font-weight:800;color:var(--stone);margin-bottom:6px}.field input,.field select,.field textarea{width:100%;padding:12px 14px;border:1px solid var(--line);border-radius:10px;font-family:inherit;font-size:.96rem;color:var(--ink);background:var(--paper);transition:border-color .15s,box-shadow .15s}.field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--sea);box-shadow:0 0 0 3px rgba(63,122,130,.16)}.field textarea{resize:vertical;min-height:84px}.row2{display:grid;grid-template-columns:1fr 1fr;gap:14px}form .btn{width:100%;margin-top:6px;font-size:1rem;padding:14px}.formnote{font-size:.78rem;color:var(--stone);text-align:center;margin-top:14px}.form-ok{display:none;background:var(--olive);color:#fff;padding:16px;border-radius:10px;font-size:.95rem;margin-top:16px;text-align:center}@media(max-width:780px){.enquire .grid{grid-template-columns:1fr;gap:34px}.row2{grid-template-columns:1fr}}
+
+  footer{background:var(--ink);color:#cdc4b6;padding:54px 0 30px}footer .grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:40px;margin-bottom:36px}footer h4{font-family:'Fraunces',serif;color:#fff;font-size:1.3rem;margin-bottom:10px}footer p,footer a,footer span{font-size:.9rem;color:#b6ab9c;text-decoration:none;line-height:1.9}footer a:hover{color:#fff}footer .col h5{font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:#8a8073;margin-bottom:10px;font-weight:800}.footbar{border-top:1px solid #3d3730;padding-top:20px;font-size:.8rem;color:#8a8073;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}.footbar span{font-size:.8rem;color:#8a8073}@media(max-width:780px){footer .grid{grid-template-columns:1fr;gap:26px}}
+
+  .mobile-cta{display:none}@media(max-width:780px){.mobile-cta{display:flex;position:fixed;bottom:0;left:0;right:0;z-index:60;gap:10px;padding:12px 16px;background:rgba(251,247,240,.96);backdrop-filter:blur(8px);border-top:1px solid var(--line)}.mobile-cta a{flex:1;text-align:center;padding:13px;border-radius:10px;text-decoration:none;font-weight:800;font-size:.92rem}.mobile-cta .call{background:var(--olive);color:#fff}.mobile-cta .ask{background:var(--terracotta);color:#fff}body{padding-bottom:68px}}
+  .reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}.reveal.in{opacity:1;transform:none}@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}.place img,.villa,.btn{transition:none}}
+</style>
+</head>
+<body>
+<div class="topbar">
+  <div class="wrap">
+    <span class="where" data-i18n="top_where">Κουρεμένος · Παλαίκαστρο · Ανατολική Κρήτη</span>
+    <span><a href="tel:+302843061049">☎ +30 28430 61049</a>　·　<a href="tel:+306973048379">📱 +30 6973 048 379</a></span>
+  </div>
+</div>
+
+<nav>
+  <div class="wrap">
+    <a class="brand" href="#top">Dretakis Villas <small data-i18n="brand_small">Στον λόφο</small></a>
+    <div class="navlinks">
+      <a href="#villas" data-i18n="nav_villas">Οι βίλες</a>
+      <a href="#amenities" data-i18n="nav_amenities">Παροχές</a>
+      <a href="#explore" data-i18n="nav_area">Η περιοχή</a>
+      <a href="#enquire" data-i18n="nav_contact">Επικοινωνία</a>
+    </div>
+    <div class="nav-actions">
+      <div class="lang-switch" aria-label="Language switcher">
+        <button type="button" data-lang-btn="el" class="active">EL</button>
+        <button type="button" data-lang-btn="en">EN</button>
+      </div>
+      <a class="btn nav-cta" href="#enquire" data-i18n="nav_cta">Ζητήστε προσφορά</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <img class="hero-img" src="https://images.pexels.com/photos/10045621/pexels-photo-10045621.jpeg?auto=compress&cs=tinysrgb&w=2000&q=80" alt="Θέα στην κρητική ακτογραμμή με γαλάζια νερά" data-i18n-alt="hero_alt">
+  <div class="hero-grad"></div>
+  <div class="wrap">
+    <span class="eyebrow" data-i18n="hero_eyebrow">Τρεις παραδοσιακές βίλες · πάνω από την παραλία Κουρεμένου</span>
+    <h1 data-i18n="hero_title">Ξυπνήστε με θέα στον κόλπο, τους ελαιώνες και απόλυτη ησυχία.</h1>
+    <p class="lead" data-i18n="hero_lead">Πέτρινες κρητικές βίλες σε ήσυχο λόφο κοντά στο Παλαίκαστρο — θέα θάλασσα από κάθε βεράντα, κήπος με ελιές και οι Ευαγγελία & Γιώργος να σας καλωσορίζουν προσωπικά.</p>
+    <div class="hero-cta">
+      <a class="btn" href="#enquire" data-i18n="hero_cta_1">Ελέγξτε ημερομηνίες & ζητήστε προσφορά</a>
+      <a class="btn btn-ghost" href="#villas" data-i18n="hero_cta_2">Δείτε τις τρεις βίλες</a>
+    </div>
+    <div class="hero-facts">
+      <div><strong>900 m</strong> <span data-i18n="fact_beach">από την παραλία Κουρεμένου</span></div>
+      <div><strong>3</strong> <span data-i18n="fact_villas">ιδιωτικές βίλες, 4–5 άτομα η καθεμία</span></div>
+      <div><strong>2.5 km</strong> <span data-i18n="fact_village">από το χωριό Παλαίκαστρο</span></div>
+    </div>
+  </div>
+</header>
+
+<div class="strip">
+  <div class="wrap">
+    <span><svg viewBox="0 0 24 24"><path d="M3 12l2-2 4 4 8-8 2 2-10 10z"/></svg><span data-i18n="strip_1">Οικογενειακή φιλοξενία από τους ιδιοκτήτες</span></span>
+    <span><svg viewBox="0 0 24 24"><path d="M12 3a9 9 0 100 18 9 9 0 000-18z"/><path d="M12 7v5l3 2"/></svg><span data-i18n="strip_2">Ήρεμη και χαλαρή τοποθεσία</span></span>
+    <span><svg viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></svg><span data-i18n="strip_3">A/C, θέρμανση & δωρεάν WiFi</span></span>
+    <span><svg viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8"/></svg><span data-i18n="strip_4">Κοντά σε παραλία για windsurf</span></span>
+  </div>
+</div>
+
+<section class="welcome" id="welcome">
+  <div class="wrap">
+    <div class="grid reveal">
+      <div>
+        <span class="eyebrow" data-i18n="welcome_eyebrow">Καλωσόρισμα από τους ιδιοκτήτες</span>
+        <h2 data-i18n="welcome_title">Φιλοξενία, με τον παλιό κρητικό τρόπο.</h2>
+        <blockquote data-i18n="welcome_quote">“Οι τρεις βίλες μας βρίσκονται στην πλαγιά του λόφου, μέσα στον κήπο και τις ελιές μας, με θέα στον κόλπο του Κουρεμένου. Τις χτίσαμε με παραδοσιακό χαρακτήρα — και κρατάμε το καλωσόρισμα εξίσου αυθεντικό.”</blockquote>
+        <p style="color:var(--stone);margin-bottom:20px" data-i18n="welcome_text">Στον κήπο υπάρχει ακόμη και κρητικός ξυλόφουρνος, για όσους θέλουν να δοκιμάσουν παλιές συνταγές. Δύο μικρές ψαροταβέρνες βρίσκονται στην παραλία, ενώ το Παλαίκαστρο είναι μόλις λίγα λεπτά με το αυτοκίνητο.</p>
+        <p class="sig"><strong data-i18n="hosts">Ευαγγελία & Γιώργος Δρετάκης</strong> <span data-i18n="hosts_sub">— οι οικοδεσπότες σας</span></p>
+      </div>
+      <img src="https://images.pexels.com/photos/34803738/pexels-photo-34803738.jpeg?auto=compress&cs=tinysrgb&w=1200&q=80" alt="Ελαιώνας με λουλούδια και πέτρες κάτω από γαλάζιο ουρανό" data-i18n-alt="welcome_alt">
+    </div>
+  </div>
+</section>
+
+<section class="villas" id="villas">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow" data-i18n="villas_eyebrow">Επιλέξτε τη βίλα σας</span>
+      <h2 data-i18n="villas_title">Τρεις βίλες, ένας πανέμορφος λόφος.</h2>
+      <p data-i18n="villas_text">Κάθε βίλα είναι πλήρως αυτόνομη, με δική της κουζίνα, μπάνιο και ηλιόλουστη βεράντα. Διαλέξτε μία ή κρατήστε δύο μαζί για μεγαλύτερη παρέα.</p>
+    </div>
+    <div class="villa-grid reveal">
+      <article class="villa">
+        <img class="ph" src="https://images.pexels.com/photos/5827147/pexels-photo-5827147.jpeg?auto=compress&cs=tinysrgb&w=900&q=80" alt="Πέτρινο παραδοσιακό σπίτι με κεραμίδια και ελληνική σημαία" data-i18n-alt="villa_a_alt">
+        <div class="body"><span class="tag">Type V2LK</span><h3>Villa A</h3><p class="cap" data-i18n="villa_a_cap">Για 4–5 άτομα · ψηλότερα στον λόφο</p><ul>
+          <li><span data-i18n="li_bedrooms">Υπνοδωμάτια</span><span data-i18n="li_2sep">2 ξεχωριστά</span></li>
+          <li><span data-i18n="li_beds">Κρεβάτια</span><span data-i18n="villa_ab_beds">1 διπλό · 2 μονά · +1</span></li>
+          <li><span data-i18n="li_living">Σαλόνι</span><span data-i18n="li_sleeping_area">Με χώρο ύπνου</span></li>
+          <li><span data-i18n="li_comforts">Παροχές</span><span data-i18n="li_ac_heat_wifi">A/C · θέρμανση · WiFi</span></li>
+          <li><span data-i18n="li_outside">Εξωτερικός χώρος</span><span data-i18n="li_veranda">Μεγάλη ηλιόλουστη βεράντα</span></li>
+        </ul><div class="villa-cta"><a href="#enquire" data-villa="Villa A" data-i18n="villa_a_cta">Ρωτήστε για τη Villa A</a></div></div>
+      </article>
+      <article class="villa">
+        <img class="ph" src="https://images.pexels.com/photos/29851570/pexels-photo-29851570.jpeg?auto=compress&cs=tinysrgb&w=900&q=80" alt="Λευκή ελληνική βίλα με βεράντα και θέα στη θάλασσα" data-i18n-alt="villa_b_alt">
+        <div class="body"><span class="tag">Type V2LK</span><h3>Villa B</h3><p class="cap" data-i18n="villa_b_cap">Για 4–5 άτομα · 15 m από τη Villa A</p><ul>
+          <li><span data-i18n="li_bedrooms">Υπνοδωμάτια</span><span data-i18n="li_2sep">2 ξεχωριστά</span></li>
+          <li><span data-i18n="li_beds">Κρεβάτια</span><span data-i18n="villa_ab_beds">1 διπλό · 2 μονά · +1</span></li>
+          <li><span data-i18n="li_living">Σαλόνι</span><span data-i18n="li_sleeping_area">Με χώρο ύπνου</span></li>
+          <li><span data-i18n="li_comforts">Παροχές</span><span data-i18n="li_ac_heat_wifi">A/C · θέρμανση · WiFi</span></li>
+          <li><span data-i18n="li_best_for">Ιδανική για</span><span data-i18n="li_two_families">Δύο οικογένειες μαζί</span></li>
+        </ul><div class="villa-cta"><a href="#enquire" data-villa="Villa B" data-i18n="villa_b_cta">Ρωτήστε για τη Villa B</a></div></div>
+      </article>
+      <article class="villa">
+        <img class="ph" src="https://images.pexels.com/photos/16935117/pexels-photo-16935117.jpeg?auto=compress&cs=tinysrgb&w=900&q=80" alt="Λευκή ελληνική κατοικία με μπλε παράθυρα και θέα στο Αιγαίο" data-i18n-alt="villa_c_alt">
+        <div class="body"><span class="tag">Type V2L</span><h3>Villa C</h3><p class="cap" data-i18n="villa_c_cap">Για 4 άτομα · χαμηλότερα στον λόφο, 60 m κάτω</p><ul>
+          <li><span data-i18n="li_bedrooms">Υπνοδωμάτια</span><span data-i18n="li_2sep">2 ξεχωριστά</span></li>
+          <li><span data-i18n="li_beds">Κρεβάτια</span><span data-i18n="villa_c_beds">1 διπλό · 2 μονά</span></li>
+          <li><span data-i18n="li_living">Σαλόνι</span><span data-i18n="li_open_kitchen">Ενιαίος χώρος με κουζίνα</span></li>
+          <li><span data-i18n="li_comforts">Παροχές</span><span data-i18n="li_ac_wifi">A/C · WiFi</span></li>
+          <li><span data-i18n="li_outside">Εξωτερικός χώρος</span><span data-i18n="li_veranda_sea">Μεγάλη βεράντα, θέα θάλασσα</span></li>
+        </ul><div class="villa-cta"><a href="#enquire" data-villa="Villa C" data-i18n="villa_c_cta">Ρωτήστε για τη Villa C</a></div></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="amen" id="amenities">
+  <div class="wrap">
+    <div class="sec-head reveal"><span class="eyebrow" data-i18n="amen_eyebrow">Τι περιλαμβάνεται</span><h2 data-i18n="amen_title">Όλα όσα χρειάζεστε για ήρεμες διακοπές.</h2><p data-i18n="amen_text">Αυτονομία, άνεση και ένας κήπος φτιαγμένος για μεγάλα καλοκαιρινά βράδια.</p></div>
+    <div class="amen-grid reveal">
+      <div class="amen-card"><svg viewBox="0 0 24 24"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/></svg><h3 data-i18n="amen_1_title">Εξοπλισμένες κουζίνες</h3><p data-i18n="amen_1_text">Κάθε βίλα έχει δική της κουζίνα — μαγειρέψτε άνετα ή κατεβείτε στις ταβέρνες της παραλίας.</p></div>
+      <div class="amen-card"><svg viewBox="0 0 24 24"><path d="M4 14a8 8 0 0116 0"/><path d="M12 6V3M4 14h16M7 18l-1 3M17 18l1 3"/></svg><h3 data-i18n="amen_2_title">Κρητικός ξυλόφουρνος</h3><p data-i18n="amen_2_text">Πραγματικός ξυλόφουρνος στον κήπο για παραδοσιακές συνταγές με αυθεντικό τρόπο.</p></div>
+      <div class="amen-card"><svg viewBox="0 0 24 24"><path d="M2 12h20"/><path d="M5 12a7 7 0 0114 0"/><path d="M9 19h6"/></svg><h3 data-i18n="amen_3_title">A/C & θέρμανση</h3><p data-i18n="amen_3_text">Κλιματισμός σε κάθε βίλα και κεντρική θέρμανση στις Villas A & B για πιο δροσερές περιόδους.</p></div>
+      <div class="amen-card"><svg viewBox="0 0 24 24"><path d="M2 8a16 16 0 0120 0"/><path d="M5 12a11 11 0 0114 0"/><path d="M8.5 15.5a6 6 0 017 0"/><circle cx="12" cy="19" r="1"/></svg><h3 data-i18n="amen_4_title">Δωρεάν WiFi</h3><p data-i18n="amen_4_text">Σύνδεση internet για να είστε όσο συνδεδεμένοι θέλετε — ή όσο αποσυνδεδεμένοι χρειάζεστε.</p></div>
+      <div class="amen-card"><svg viewBox="0 0 24 24"><path d="M12 2v20M5 9c2 0 4 1 4 4M19 9c-2 0-4 1-4 4"/></svg><h3 data-i18n="amen_5_title">Κήπος με ελιές</h3><p data-i18n="amen_5_text">Ο λόφος, οι ελιές και οι βεράντες σας περιμένουν για ξεκούραση με θέα στον κόλπο.</p></div>
+      <div class="amen-card"><svg viewBox="0 0 24 24"><path d="M3 18l4-9 4 6 3-7 4 10"/><path d="M2 21h20"/></svg><h3 data-i18n="amen_6_title">Θέα θάλασσα & βουνό</h3><p data-i18n="amen_6_text">Ανοιχτή θέα προς την παραλία Κουρεμένου και το φυσικό τοπίο της Ανατολικής Κρήτης.</p></div>
+      <div class="amen-card"><svg viewBox="0 0 24 24"><path d="M4 20c4-6 12-6 16 0"/><path d="M12 4l2 4-2 2-2-2z"/></svg><h3 data-i18n="amen_7_title">Περπάτημα ως την παραλία</h3><p data-i18n="amen_7_text">Περίπου 900 m ανάμεσα στους ελαιώνες μέχρι την μεγάλη παραλία Κουρεμένου.</p></div>
+      <div class="amen-card"><svg viewBox="0 0 24 24"><path d="M12 3v18M3 8h18M3 16h18"/></svg><h3 data-i18n="amen_8_title">Ησυχία & ιδιωτικότητα</h3><p data-i18n="amen_8_text">Ιδανικό σημείο για πραγματική ηρεμία — τρεις βίλες και πολλή φύση γύρω σας.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="explore" id="explore">
+  <div class="wrap">
+    <div class="sec-head reveal"><span class="eyebrow" data-i18n="explore_eyebrow">Από την πόρτα σας</span><h2 data-i18n="explore_title">Η Ανατολική Κρήτη στην πιο αυθεντική της πλευρά.</h2><p data-i18n="explore_text">Παραλίες, φοίνικες, χωριά και μοναδικά τοπία σε ένα από τα πιο ήσυχα και όμορφα κομμάτια της Κρήτης.</p></div>
+    <div class="grid reveal">
+      <a class="place" href="#enquire"><img src="https://images.pexels.com/photos/30528327/pexels-photo-30528327.jpeg?auto=compress&cs=tinysrgb&w=900&q=80" alt="Γαλαζοπράσινη λιμνοθάλασσα και βραχώδης ακτογραμμή στην Κρήτη" data-i18n-alt="place_1_alt"><div class="ov"></div><div class="txt"><span class="dist">≈ 900 m</span><h3 data-i18n="place_1">Παραλία Κουρεμένου & windsurfing</h3></div></a>
+      <a class="place" href="#enquire"><img src="https://images.pexels.com/photos/28523451/pexels-photo-28523451.jpeg?auto=compress&cs=tinysrgb&w=900&q=80" alt="Παραθαλάσσια κρητική πόλη με βουνά στο βάθος" data-i18n-alt="place_2_alt"><div class="ov"></div><div class="txt"><span class="dist">≈ 8 km</span><h3 data-i18n="place_2">Παραλία Βάι με το φοινικόδασος</h3></div></a>
+      <a class="place" href="#enquire"><img src="https://images.pexels.com/photos/11086294/pexels-photo-11086294.jpeg?auto=compress&cs=tinysrgb&w=900&q=80" alt="Ελαιώνας με πέτρινους τοίχους και παλιά δέντρα" data-i18n-alt="place_3_alt"><div class="ov"></div><div class="txt"><span class="dist">≈ 10 km</span><h3 data-i18n="place_3">Μονή Τοπλού και αυθεντικά χωριά</h3></div></a>
+    </div>
+    <p style="margin-top:24px;color:var(--stone);font-size:.95rem" data-i18n="explore_note">Το Παλαίκαστρο (2.5 km) έχει ταβέρνες, καφέ, mini-market και βραδινή ζωή. Η Σητεία και το λιμάνι της βρίσκονται περίπου 19 km δυτικά.</p>
+  </div>
+</section>
+
+<section class="enquire" id="enquire">
+  <div class="wrap"><div class="grid">
+    <div class="reveal"><span class="eyebrow" data-i18n="enq_eyebrow">Ζητήστε προσφορά</span><h2 data-i18n="enq_title">Στείλτε μας τις ημερομηνίες σας — θα σας απαντήσουμε με τιμή.</h2><p class="lead" data-i18n="enq_text">Χωρίς μεσάζοντες. Στείλτε μήνυμα και οι Ευαγγελία & Γιώργος θα απαντήσουν προσωπικά με διαθεσιμότητα και την καλύτερη τιμή για τη διαμονή σας.</p>
+      <div class="contact-line"><svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.8 19.8 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.8 19.8 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.13.96.36 1.9.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0122 16.92z"/></svg><div><small data-i18n="call_fax">Τηλέφωνο / Fax</small><a href="tel:+302843061049">+30 28430 61049</a></div></div>
+      <div class="contact-line"><svg viewBox="0 0 24 24"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M11 18h2"/></svg><div><small data-i18n="mobile">Κινητό</small><a href="tel:+306973048379">+30 6973 048 379</a></div></div>
+      <div class="contact-line"><svg viewBox="0 0 24 24"><path d="M4 4h16v16H4z"/><path d="M4 6l8 6 8-6"/></svg><div><small>Email</small><a href="mailto:d_dretakis@yahoo.gr">d_dretakis@yahoo.gr</a></div></div>
+      <div class="contact-line"><svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 12-9 12s-9-5-9-12a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg><div><small data-i18n="where_are">Πού είμαστε</small><span data-i18n="address">Λόφος Κουρεμένου, Παλαίκαστρο, Σητεία — Ανατολική Κρήτη</span></div></div>
+    </div>
+    <div class="reveal"><form id="enquiry" novalidate><h3 data-i18n="form_title">Αίτημα διαθεσιμότητας</h3><p class="formsub" data-i18n="form_sub">Θέλει ένα λεπτό. Απαντάμε μέσα στην ημέρα.</p>
+      <div class="field"><label for="name" data-i18n="label_name">Ονοματεπώνυμο</label><input id="name" type="text" autocomplete="name" placeholder="Όνομα και επώνυμο" data-i18n-placeholder="ph_name" required></div>
+      <div class="row2"><div class="field"><label for="email" data-i18n="label_email">Email</label><input id="email" type="email" autocomplete="email" placeholder="you@email.com" data-i18n-placeholder="ph_email" required></div><div class="field"><label for="phone" data-i18n="label_phone">Τηλέφωνο (προαιρετικό)</label><input id="phone" type="tel" autocomplete="tel" placeholder="+…"></div></div>
+      <div class="row2"><div class="field"><label for="arrive" data-i18n="label_arrive">Άφιξη</label><input id="arrive" type="date"></div><div class="field"><label for="depart" data-i18n="label_depart">Αναχώρηση</label><input id="depart" type="date"></div></div>
+      <div class="row2"><div class="field"><label for="guests" data-i18n="label_guests">Άτομα</label><select id="guests"><option value="1–2">1–2</option><option value="3–4" selected>3–4</option><option value="5">5</option><option value="6+" data-i18n="opt_6plus">6+ (δύο βίλες)</option></select></div><div class="field"><label for="villa" data-i18n="label_villa">Βίλα</label><select id="villa"><option value="Any" selected data-i18n="opt_any">Όποια μας ταιριάζει</option><option value="Villa A">Villa A</option><option value="Villa B">Villa B</option><option value="Villa C">Villa C</option><option value="Two villas" data-i18n="opt_two_villas">Δύο βίλες</option></select></div></div>
+      <div class="field"><label for="msg" data-i18n="label_msg">Κάτι ακόμη;</label><textarea id="msg" placeholder="Ευέλικτες ημερομηνίες, οικογένεια με παιδιά, ταξίδι για windsurfing…" data-i18n-placeholder="ph_msg"></textarea></div>
+      <button class="btn" type="submit" data-i18n="form_btn">Στείλτε το αίτημα</button><p class="formnote" data-i18n="form_note">Ή καλέστε μας απευθείας — μας αρέσει να μιλάμε με τους επισκέπτες μας.</p><div class="form-ok" id="ok" data-i18n="form_ok">Ευχαριστούμε — το αίτημά σας είναι έτοιμο για αποστολή. Θα σας απαντήσουμε με διαθεσιμότητα και προσφορά.</div>
+    </form></div>
+  </div></div>
+</section>
+
+<footer>
+  <div class="wrap"><div class="grid"><div><h4>Dretakis Villas</h4><p data-i18n="footer_about">Τρεις παραδοσιακές κρητικές βίλες στον λόφο πάνω από την παραλία Κουρεμένου, κοντά στο Παλαίκαστρο της Ανατολικής Κρήτης. Φιλοξενία από τους ιδιοκτήτες για επισκέπτες που θέλουν ησυχία, θέα και αυθεντική Κρήτη.</p></div><div class="col"><h5 data-i18n="footer_visit">Πλοήγηση</h5><a href="#villas" data-i18n="nav_villas">Οι βίλες</a><br><a href="#amenities" data-i18n="nav_amenities">Παροχές</a><br><a href="#explore" data-i18n="nav_area">Η περιοχή</a><br><a href="#enquire" data-i18n="nav_cta">Ζητήστε προσφορά</a></div><div class="col"><h5 data-i18n="nav_contact">Επικοινωνία</h5><a href="tel:+302843061049">Tel / Fax +30 28430 61049</a><br><a href="tel:+306973048379">Mob +30 6973 048 379</a><br><a href="mailto:d_dretakis@yahoo.gr">d_dretakis@yahoo.gr</a><br><span data-i18n="footer_location">Κουρεμένος, Παλαίκαστρο, Σητεία</span></div></div>
+    <div class="footbar"><span>© <span id="yr"></span> Dretakis Villas · <span data-i18n="foot_left">Παλαίκαστρο–Κουρεμένος, Ανατολική Κρήτη</span></span><span data-i18n="foot_right">Demo εικόνες από Pexels · Ηρεμία και φιλοξενία, παραδοσιακά.</span></div>
+  </div>
+</footer>
+
+<div class="mobile-cta"><a class="call" href="tel:+306973048379" data-i18n="mobile_call">Καλέστε μας</a><a class="ask" href="#enquire" data-i18n="nav_cta">Ζητήστε προσφορά</a></div>
+
+<script>
+(function(){
+  const t={
+    el:{
+      metaTitle:'Dretakis Villas — Παραδοσιακές κρητικές βίλες πάνω από την παραλία Κουρεμένου',
+      metaDesc:'Τρεις παραδοσιακές πέτρινες βίλες σε ήσυχο λόφο πάνω από την παραλία Κουρεμένου, κοντά στο Παλαίκαστρο στην Ανατολική Κρήτη. Θέα θάλασσα, κήπος με ελιές, ξυλόφουρνος, A/C και WiFi.',
+      top_where:'Κουρεμένος · Παλαίκαστρο · Ανατολική Κρήτη',brand_small:'Στον λόφο',nav_villas:'Οι βίλες',nav_amenities:'Παροχές',nav_area:'Η περιοχή',nav_contact:'Επικοινωνία',nav_cta:'Ζητήστε προσφορά',
+      hero_alt:'Θέα στην κρητική ακτογραμμή με γαλάζια νερά',hero_eyebrow:'Τρεις παραδοσιακές βίλες · πάνω από την παραλία Κουρεμένου',hero_title:'Ξυπνήστε με θέα στον κόλπο, τους ελαιώνες και απόλυτη ησυχία.',hero_lead:'Πέτρινες κρητικές βίλες σε ήσυχο λόφο κοντά στο Παλαίκαστρο — θέα θάλασσα από κάθε βεράντα, κήπος με ελιές και οι Ευαγγελία & Γιώργος να σας καλωσορίζουν προσωπικά.',hero_cta_1:'Ελέγξτε ημερομηνίες & ζητήστε προσφορά',hero_cta_2:'Δείτε τις τρεις βίλες',fact_beach:'από την παραλία Κουρεμένου',fact_villas:'ιδιωτικές βίλες, 4–5 άτομα η καθεμία',fact_village:'από το χωριό Παλαίκαστρο',
+      strip_1:'Οικογενειακή φιλοξενία από τους ιδιοκτήτες',strip_2:'Ήρεμη και χαλαρή τοποθεσία',strip_3:'A/C, θέρμανση & δωρεάν WiFi',strip_4:'Κοντά σε παραλία για windsurf',
+      welcome_eyebrow:'Καλωσόρισμα από τους ιδιοκτήτες',welcome_title:'Φιλοξενία, με τον παλιό κρητικό τρόπο.',welcome_quote:'“Οι τρεις βίλες μας βρίσκονται στην πλαγιά του λόφου, μέσα στον κήπο και τις ελιές μας, με θέα στον κόλπο του Κουρεμένου. Τις χτίσαμε με παραδοσιακό χαρακτήρα — και κρατάμε το καλωσόρισμα εξίσου αυθεντικό.”',welcome_text:'Στον κήπο υπάρχει ακόμη και κρητικός ξυλόφουρνος, για όσους θέλουν να δοκιμάσουν παλιές συνταγές. Δύο μικρές ψαροταβέρνες βρίσκονται στην παραλία, ενώ το Παλαίκαστρο είναι μόλις λίγα λεπτά με το αυτοκίνητο.',hosts:'Ευαγγελία & Γιώργος Δρετάκης',hosts_sub:'— οι οικοδεσπότες σας',welcome_alt:'Ελαιώνας με λουλούδια και πέτρες κάτω από γαλάζιο ουρανό',
+      villas_eyebrow:'Επιλέξτε τη βίλα σας',villas_title:'Τρεις βίλες, ένας πανέμορφος λόφος.',villas_text:'Κάθε βίλα είναι πλήρως αυτόνομη, με δική της κουζίνα, μπάνιο και ηλιόλουστη βεράντα. Διαλέξτε μία ή κρατήστε δύο μαζί για μεγαλύτερη παρέα.',villa_a_alt:'Πέτρινο παραδοσιακό σπίτι με κεραμίδια και ελληνική σημαία',villa_b_alt:'Λευκή ελληνική βίλα με βεράντα και θέα στη θάλασσα',villa_c_alt:'Λευκή ελληνική κατοικία με μπλε παράθυρα και θέα στο Αιγαίο',villa_a_cap:'Για 4–5 άτομα · ψηλότερα στον λόφο',villa_b_cap:'Για 4–5 άτομα · 15 m από τη Villa A',villa_c_cap:'Για 4 άτομα · χαμηλότερα στον λόφο, 60 m κάτω',li_bedrooms:'Υπνοδωμάτια',li_2sep:'2 ξεχωριστά',li_beds:'Κρεβάτια',villa_ab_beds:'1 διπλό · 2 μονά · +1',villa_c_beds:'1 διπλό · 2 μονά',li_living:'Σαλόνι',li_sleeping_area:'Με χώρο ύπνου',li_open_kitchen:'Ενιαίος χώρος με κουζίνα',li_comforts:'Παροχές',li_ac_heat_wifi:'A/C · θέρμανση · WiFi',li_ac_wifi:'A/C · WiFi',li_outside:'Εξωτερικός χώρος',li_veranda:'Μεγάλη ηλιόλουστη βεράντα',li_veranda_sea:'Μεγάλη βεράντα, θέα θάλασσα',li_best_for:'Ιδανική για',li_two_families:'Δύο οικογένειες μαζί',villa_a_cta:'Ρωτήστε για τη Villa A',villa_b_cta:'Ρωτήστε για τη Villa B',villa_c_cta:'Ρωτήστε για τη Villa C',
+      amen_eyebrow:'Τι περιλαμβάνεται',amen_title:'Όλα όσα χρειάζεστε για ήρεμες διακοπές.',amen_text:'Αυτονομία, άνεση και ένας κήπος φτιαγμένος για μεγάλα καλοκαιρινά βράδια.',amen_1_title:'Εξοπλισμένες κουζίνες',amen_1_text:'Κάθε βίλα έχει δική της κουζίνα — μαγειρέψτε άνετα ή κατεβείτε στις ταβέρνες της παραλίας.',amen_2_title:'Κρητικός ξυλόφουρνος',amen_2_text:'Πραγματικός ξυλόφουρνος στον κήπο για παραδοσιακές συνταγές με αυθεντικό τρόπο.',amen_3_title:'A/C & θέρμανση',amen_3_text:'Κλιματισμός σε κάθε βίλα και κεντρική θέρμανση στις Villas A & B για πιο δροσερές περιόδους.',amen_4_title:'Δωρεάν WiFi',amen_4_text:'Σύνδεση internet για να είστε όσο συνδεδεμένοι θέλετε — ή όσο αποσυνδεδεμένοι χρειάζεστε.',amen_5_title:'Κήπος με ελιές',amen_5_text:'Ο λόφος, οι ελιές και οι βεράντες σας περιμένουν για ξεκούραση με θέα στον κόλπο.',amen_6_title:'Θέα θάλασσα & βουνό',amen_6_text:'Ανοιχτή θέα προς την παραλία Κουρεμένου και το φυσικό τοπίο της Ανατολικής Κρήτης.',amen_7_title:'Περπάτημα ως την παραλία',amen_7_text:'Περίπου 900 m ανάμεσα στους ελαιώνες μέχρι την μεγάλη παραλία Κουρεμένου.',amen_8_title:'Ησυχία & ιδιωτικότητα',amen_8_text:'Ιδανικό σημείο για πραγματική ηρεμία — τρεις βίλες και πολλή φύση γύρω σας.',
+      explore_eyebrow:'Από την πόρτα σας',explore_title:'Η Ανατολική Κρήτη στην πιο αυθεντική της πλευρά.',explore_text:'Παραλίες, φοίνικες, χωριά και μοναδικά τοπία σε ένα από τα πιο ήσυχα και όμορφα κομμάτια της Κρήτης.',place_1_alt:'Γαλαζοπράσινη λιμνοθάλασσα και βραχώδης ακτογραμμή στην Κρήτη',place_2_alt:'Παραθαλάσσια κρητική πόλη με βουνά στο βάθος',place_3_alt:'Ελαιώνας με πέτρινους τοίχους και παλιά δέντρα',place_1:'Παραλία Κουρεμένου & windsurfing',place_2:'Παραλία Βάι με το φοινικόδασος',place_3:'Μονή Τοπλού και αυθεντικά χωριά',explore_note:'Το Παλαίκαστρο (2.5 km) έχει ταβέρνες, καφέ, mini-market και βραδινή ζωή. Η Σητεία και το λιμάνι της βρίσκονται περίπου 19 km δυτικά.',
+      enq_eyebrow:'Ζητήστε προσφορά',enq_title:'Στείλτε μας τις ημερομηνίες σας — θα σας απαντήσουμε με τιμή.',enq_text:'Χωρίς μεσάζοντες. Στείλτε μήνυμα και οι Ευαγγελία & Γιώργος θα απαντήσουν προσωπικά με διαθεσιμότητα και την καλύτερη τιμή για τη διαμονή σας.',call_fax:'Τηλέφωνο / Fax',mobile:'Κινητό',where_are:'Πού είμαστε',address:'Λόφος Κουρεμένου, Παλαίκαστρο, Σητεία — Ανατολική Κρήτη',form_title:'Αίτημα διαθεσιμότητας',form_sub:'Θέλει ένα λεπτό. Απαντάμε μέσα στην ημέρα.',label_name:'Ονοματεπώνυμο',ph_name:'Όνομα και επώνυμο',label_email:'Email',ph_email:'you@email.com',label_phone:'Τηλέφωνο (προαιρετικό)',label_arrive:'Άφιξη',label_depart:'Αναχώρηση',label_guests:'Άτομα',label_villa:'Βίλα',opt_6plus:'6+ (δύο βίλες)',opt_any:'Όποια μας ταιριάζει',opt_two_villas:'Δύο βίλες',label_msg:'Κάτι ακόμη;',ph_msg:'Ευέλικτες ημερομηνίες, οικογένεια με παιδιά, ταξίδι για windsurfing…',form_btn:'Στείλτε το αίτημα',form_note:'Ή καλέστε μας απευθείας — μας αρέσει να μιλάμε με τους επισκέπτες μας.',form_ok:'Ευχαριστούμε — το αίτημά σας είναι έτοιμο για αποστολή. Θα σας απαντήσουμε με διαθεσιμότητα και προσφορά.',alert_required:'Παρακαλώ προσθέστε όνομα και email για να μπορέσουμε να σας απαντήσουμε.',email_subject:'Αίτημα διαθεσιμότητας — Dretakis Villas',mail_name:'Όνομα',mail_email:'Email',mail_phone:'Τηλέφωνο',mail_arrive:'Άφιξη',mail_depart:'Αναχώρηση',mail_guests:'Άτομα',mail_villa:'Βίλα',mail_message:'Μήνυμα',
+      footer_about:'Τρεις παραδοσιακές κρητικές βίλες στον λόφο πάνω από την παραλία Κουρεμένου, κοντά στο Παλαίκαστρο της Ανατολικής Κρήτης. Φιλοξενία από τους ιδιοκτήτες για επισκέπτες που θέλουν ησυχία, θέα και αυθεντική Κρήτη.',footer_visit:'Πλοήγηση',footer_location:'Κουρεμένος, Παλαίκαστρο, Σητεία',foot_left:'Παλαίκαστρο–Κουρεμένος, Ανατολική Κρήτη',foot_right:'Demo εικόνες από Pexels · Ηρεμία και φιλοξενία, παραδοσιακά.',mobile_call:'Καλέστε μας'
+    },
+    en:{
+      metaTitle:'Dretakis Villas — Traditional Cretan villas above Kouremenos beach',
+      metaDesc:'Three traditional stone villas on a quiet hillside above Kouremenos beach, near Palekastro in East Crete. Sea views, olive-grove garden, wood oven, A/C and WiFi.',
+      top_where:'Kouremenos · Palekastro · East Crete',brand_small:'On the hill',nav_villas:'The villas',nav_amenities:'Comforts',nav_area:'The area',nav_contact:'Contact',nav_cta:'Ask for an offer',
+      hero_alt:'View of the Cretan coastline with bright blue water',hero_eyebrow:'Three traditional villas · above Kouremenos beach',hero_title:'Wake to the bay, the olive groves, and nothing else.',hero_lead:'Stone-built Cretan villas on a quiet hillside near Palekastro — sea views from every veranda, an olive-grove garden, and Evagelia & George welcoming you personally.',hero_cta_1:'Check dates & ask for an offer',hero_cta_2:'See the three villas',fact_beach:'to Kouremenos beach',fact_villas:'private villas, 4–5 guests each',fact_village:'to Palekastro village',
+      strip_1:'Owner-hosted, family-run',strip_2:'Quiet, peaceful setting',strip_3:'A/C, heating & free WiFi',strip_4:'Walk to windsurf beach',
+      welcome_eyebrow:'A welcome from the owners',welcome_title:'Hospitality, the old Cretan way.',welcome_quote:'“Our three villas sit on the slope of the hill, surrounded by our garden and olive trees, looking out over Kouremenos bay. We built them in the traditional style — and we keep the welcome traditional too.”',welcome_text:'There is even a Cretan wood oven in the garden for anyone who wants to try old recipes. Two small fish tavernas sit down on the beach, and Palekastro village is only a short drive away.',hosts:'Evagelia & George Dretakis',hosts_sub:'— your hosts',welcome_alt:'Olive grove with wildflowers and rocks under a blue sky',
+      villas_eyebrow:'Choose your villa',villas_title:'Three villas, one beautiful hillside.',villas_text:'Each villa is fully self-contained with its own kitchen, bathroom and sunny veranda. Pick one, or take two side-by-side for a larger group.',villa_a_alt:'Traditional stone house with tile roof and Greek flag',villa_b_alt:'White Greek villa with terrace and sea view',villa_c_alt:'White Greek house with blue windows and Aegean view',villa_a_cap:'For 4–5 guests · upper hillside',villa_b_cap:'For 4–5 guests · 15 m from Villa A',villa_c_cap:'For 4 guests · lower hillside, 60 m down',li_bedrooms:'Bedrooms',li_2sep:'2 separate',li_beds:'Beds',villa_ab_beds:'1 double · 2 single · +1',villa_c_beds:'1 double · 2 single',li_living:'Living room',li_sleeping_area:'With sleeping area',li_open_kitchen:'Open with kitchen',li_comforts:'Comforts',li_ac_heat_wifi:'A/C · heating · WiFi',li_ac_wifi:'A/C · WiFi',li_outside:'Outside',li_veranda:'Large sunny veranda',li_veranda_sea:'Large veranda, sea view',li_best_for:'Best for',li_two_families:'Two families together',villa_a_cta:'Ask about Villa A',villa_b_cta:'Ask about Villa B',villa_c_cta:'Ask about Villa C',
+      amen_eyebrow:"What's included",amen_title:'Everything for a slow, easy stay.',amen_text:'Self-catering comfort with the things that matter — and a garden built for long evenings.',amen_1_title:'Fitted kitchens',amen_1_text:'Each villa has its own kitchen — cook in, or wander down to the beach tavernas.',amen_2_title:'Cretan wood oven',amen_2_text:'A real wood oven in the garden for traditional recipes cooked the authentic way.',amen_3_title:'A/C & heating',amen_3_text:'Air-conditioning in every villa, plus central heating in Villas A & B for cooler seasons.',amen_4_title:'Free WiFi',amen_4_text:'WiFi internet so you can stay as connected — or as disconnected — as you want.',amen_5_title:'Olive-grove garden',amen_5_text:'The hillside, olive trees and verandas are yours to enjoy with views over the bay.',amen_6_title:'Sea & mountain views',amen_6_text:'Open views toward Kouremenos beach and the natural landscape of East Crete.',amen_7_title:'Walk to the beach',amen_7_text:'About 900 m through the olive groves to the long Kouremenos beach.',amen_8_title:'Quiet & private',amen_8_text:'An ideal spot for real peace — three villas and plenty of nature around you.',
+      explore_eyebrow:'From your doorstep',explore_title:'East Crete, at its most authentic.',explore_text:'Beaches, palm groves, villages and unique landscapes in one of Crete’s quietest, most beautiful corners.',place_1_alt:'Turquoise lagoon and rocky coastline in Crete',place_2_alt:'Coastal Cretan town with mountains in the background',place_3_alt:'Olive grove with stone walls and old trees',place_1:'Kouremenos beach & windsurfing',place_2:'Vai palm-grove beach',place_3:'Toplou Monastery and authentic villages',explore_note:'Palekastro village (2.5 km) has tavernas, cafés, mini-markets and evening life. Sitia and its harbour are about 19 km west.',
+      enq_eyebrow:'Ask for an offer',enq_title:"Tell us your dates — we'll send you a price.",enq_text:'No middlemen. Send a message and Evagelia & George will reply personally with availability and the best rate for your stay.',call_fax:'Call or fax',mobile:'Mobile',where_are:'Where we are',address:'Kouremenos hillside, Palekastro, Sitia — East Crete',form_title:'Request availability',form_sub:'Takes a minute. We reply within a day.',label_name:'Your name',ph_name:'First and last name',label_email:'Email',ph_email:'you@email.com',label_phone:'Phone (optional)',label_arrive:'Arrive',label_depart:'Depart',label_guests:'Guests',label_villa:'Villa',opt_6plus:'6+ (two villas)',opt_any:'Whichever suits us',opt_two_villas:'Two villas',label_msg:'Anything else?',ph_msg:'Flexible dates, family with young children, windsurfing trip…',form_btn:'Send my enquiry',form_note:'Or just call — we love to hear from guests directly.',form_ok:"Thank you — your enquiry is ready to send. We'll get back to you with availability and an offer.",alert_required:'Please add your name and email so we can reply.',email_subject:'Availability enquiry — Dretakis Villas',mail_name:'Name',mail_email:'Email',mail_phone:'Phone',mail_arrive:'Arrive',mail_depart:'Depart',mail_guests:'Guests',mail_villa:'Villa',mail_message:'Message',
+      footer_about:'Three traditional Cretan villas on the hillside above Kouremenos beach, near Palekastro in East Crete. Owner-hosted for guests who want quiet, sea views and a real Cretan welcome.',footer_visit:'Visit',footer_location:'Kouremenos, Palekastro, Sitia',foot_left:'Palekastro–Kouremenos, East Crete',foot_right:'Demo images from Pexels · Peace and hospitality, the traditional way.',mobile_call:'Call us'
+    }
+  };
+  let currentLang=localStorage.getItem('siteLang') || 'el';
+  const q=id=>document.getElementById(id);
+  function tr(k){return (t[currentLang]&&t[currentLang][k])||t.el[k]||k;}
+  function setLang(lang){
+    currentLang=lang;localStorage.setItem('siteLang',lang);document.documentElement.lang=lang;
+    document.title=tr('metaTitle');
+    const meta=document.querySelector('meta[name="description"]'); if(meta) meta.setAttribute('content',tr('metaDesc'));
+    document.querySelectorAll('[data-i18n]').forEach(el=>{el.textContent=tr(el.dataset.i18n);});
+    document.querySelectorAll('[data-i18n-placeholder]').forEach(el=>{el.placeholder=tr(el.dataset.i18nPlaceholder);});
+    document.querySelectorAll('[data-i18n-alt]').forEach(el=>{el.alt=tr(el.dataset.i18nAlt);});
+    document.querySelectorAll('[data-lang-btn]').forEach(btn=>btn.classList.toggle('active',btn.dataset.langBtn===lang));
+  }
+  document.querySelectorAll('[data-lang-btn]').forEach(btn=>btn.addEventListener('click',()=>setLang(btn.dataset.langBtn)));
+  document.getElementById('yr').textContent=new Date().getFullYear();
+  document.querySelectorAll('[data-villa]').forEach(function(a){
+    a.addEventListener('click',function(){var v=a.getAttribute('data-villa');var sel=q('villa');for(var i=0;i<sel.options.length;i++){if(sel.options[i].value===v||sel.options[i].text===v)sel.selectedIndex=i;}});
+  });
+  q('enquiry').addEventListener('submit',function(e){
+    e.preventDefault();
+    var g=function(id){return (q(id).value||'').trim();};
+    var name=g('name'), email=g('email');
+    if(!name||!email){alert(tr('alert_required'));return;}
+    var body=tr('mail_name')+': '+name+'\n'+tr('mail_email')+': '+email+'\n'+tr('mail_phone')+': '+g('phone')+'\n'+tr('mail_arrive')+': '+g('arrive')+'\n'+tr('mail_depart')+': '+g('depart')+'\n'+tr('mail_guests')+': '+q('guests').options[q('guests').selectedIndex].text+'\n'+tr('mail_villa')+': '+q('villa').options[q('villa').selectedIndex].text+'\n\n'+tr('mail_message')+':\n'+g('msg');
+    q('ok').style.display='block';
+    window.location.href='mailto:d_dretakis@yahoo.gr?subject='+encodeURIComponent(tr('email_subject'))+'&body='+encodeURIComponent(body);
+  });
+  var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target);}});},{threshold:.14});
+  document.querySelectorAll('.reveal').forEach(function(el){io.observe(el);});
+  setLang(currentLang);
+})();
+</script>
+</body>
+</html>
